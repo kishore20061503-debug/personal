@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:linear-gradient(rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("illustration-construction-site.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+header h1{
+    font-size:3.5rem;
+}
+
+header p{
+    font-size:1.3rem;
+    margin:15px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#ffb703;
+    color:#000;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#ffc300;
+}
+
+/* Navigation */
+nav{
+    background:#003566;
+    text-align:center;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffb703;
+}
+
+/* Sections */
+section{
+    max-width:1000px;
+    margin:40px auto;
+    padding:30px;
+}
+
+section h2{
+    color:#003566;
+    margin-bottom:20px;
+    border-left:5px solid #ffb703;
+    padding-left:10px;
+}
+
+/* Cards */
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Skills */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skills span{
+    background:#003566;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+}
+
+/* Contact */
+#contact p{
+    margin:10px 0;
+}
+
+/* Footer */
+footer{
+    background:#003566;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.5rem;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    .skills{
+        justify-content:center;
+    }
+}
+a{
+    text-decoration: none;
+    color: #000;}
